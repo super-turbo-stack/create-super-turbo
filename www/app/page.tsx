@@ -40,7 +40,7 @@ const Page = () => {
                 </p>
             </div>
             <div className="terminalContainer relative p-1 self-start mt-4 md:mt-0 justify-self-center overflow-hidden rounded-xl max-w-screen-lg">
-                <Image src="/CLI.gif" alt="CLI demo" width={800} height={450} className="rounded-lg w-full h-auto invert dark:invert-0" priority />
+                <Image unoptimized src="/CLI.gif" alt="CLI demo" width={800} height={450} className="rounded-lg w-full h-auto invert dark:invert-0" priority />
             </div>
         </main>
     );

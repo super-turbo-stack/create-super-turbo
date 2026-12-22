@@ -15,7 +15,7 @@
   "license": "MIT",
   "scripts": {
     "build": "tailwindcss -i ./src/styles.css -o ./dist/index.css",
-    "lint": "eslint src/",
+    "lint": "eslint src/ --ext .ts,.tsx",
     "dev": "tailwindcss -i ./src/styles.css -o ./dist/index.css --watch",
     "type-check": "tsc --noEmit"
   },
@@ -29,6 +29,7 @@
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
+    "eslint": "^8.57.1",
     <% if(props.packageManager === 'npm' || props.packageManager === 'yarn') { %>
     "@repo/eslint-config": "*",
     "@repo/tailwind-config": "*",

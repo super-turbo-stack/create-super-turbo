@@ -35,9 +35,6 @@ export const PackageInstallationLogs = ({
   if (nextAppDependencies?.tanstackQuery) {
     dependencies.add("@tanstack/react-query");
   }
-  if (nextAppDependencies?.recoil) {
-    dependencies.add("recoil");
-  }
   if (nextAppDependencies?.shadcnTailwind) {
     dependencies.add("shadcn-ui");
   }

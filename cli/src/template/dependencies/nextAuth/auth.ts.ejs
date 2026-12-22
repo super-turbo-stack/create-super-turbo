@@ -8,7 +8,7 @@ export const NEXT_AUTH_CONFIG = {
             username: { label: 'email', type: 'text', placeholder: '' },
             password: { label: 'password', type: 'password', placeholder: '' },
           },
-          async authorize(credentials: any) {
+          async authorize() {
             let user = null
  
             // logic to salt and hash password
@@ -36,7 +36,7 @@ export const NEXT_AUTH_CONFIG = {
         }
         return token;
         },
-      session: ({ session, token, user }: any) => {
+      session: ({ session, token }: any) => {
           if (session.user) {
               session.user.id = token.uid
           }

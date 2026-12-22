@@ -38,6 +38,7 @@
   },
   "scripts": {
     "build": "tsup",
+    "test": "tsup && node --test test/scaffold.test.cjs",
     "clean": "rm -rf ./dist",
     "dev": "tsup --watch --onSuccess \"node dist/index.js\""
   },
@@ -45,18 +46,18 @@
     "@clack/prompts": "^0.7.0",
     "@esm2cjs/execa": "6.1.1-cjs.1",
     "@types/ejs": "^3.1.5",
-    "@types/node": "^20.11.24",
-    "cfonts": "^3.3.0",
-    "chalk": "^4.0.0",
+    "@types/node": "^20.19.43",
+    "cfonts": "^3.3.1",
+    "chalk": "^4.1.2",
     "commander": "^12.1.0",
     "ejs": "^3.1.10",
-    "fs-extra": "^11.2.0",
+    "fs-extra": "^11.4.1",
     "ora": "^5.4.1",
-    "prettier": "^3.2.5",
-    "type-fest": "^4.26.1"
+    "prettier": "^3.10.3",
+    "type-fest": "^4.41.0"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
-    "tsup": "^8.3.0"
+    "tsup": "^8.5.1"
   }
 }

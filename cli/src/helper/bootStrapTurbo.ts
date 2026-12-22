@@ -47,7 +47,7 @@ export async function bootStrapTurbo({
         ],
         initialValue: "abort",
       });
-      if (overwriteDir === "abort") {
+      if (p.isCancel(overwriteDir) || overwriteDir === "abort") {
         spinner.fail("Aborting installation...");
         process.exit(1);
       }
@@ -62,7 +62,7 @@ export async function bootStrapTurbo({
         initialValue: false,
       });
 
-      if (!confirmOverwriteDir) {
+      if (confirmOverwriteDir !== true) {
         spinner.fail("Aborting installation...");
         process.exit(1);
       }

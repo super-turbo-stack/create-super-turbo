@@ -23,7 +23,6 @@ export interface reactAppDependencies {
 
 export interface nextAppDependencies {
   tanstackQuery: boolean;
-  recoil: boolean;
   shadcnTailwind: boolean;
   tailwind: boolean;
   nextAuth: boolean;

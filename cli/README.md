@@ -24,7 +24,7 @@ Each project is generated based on the results of the CLI, on a per-file basis. 
 | -------------- | -------------------- | -------------- | -------------------------------------------------- |
 | React Router   | Routing              | React          | Declarative routing for React applications         |
 | Tanstack Query | Data Fetching        | React, Next    | Powerful data-fetching library                     |
-| Recoil         | State Management     | React, Next    | State management for React apps                    |
+| Recoil         | State Management     | React          | State management for React apps                    |
 | Tailwind CSS   | Utility-first CSS    | React, Next    | Utility-first CSS framework                        |
 | Shadcn-UI      | UI Component Library | React, Next    | Accessible and customizable UI components          |
 | NextAuth       | Authentication       | Next           | Authentication for Next.js apps                    |

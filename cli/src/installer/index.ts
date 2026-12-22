@@ -61,7 +61,6 @@ export const InstallPackages = async ({
 
     if (nextApps > 0) {
       let nextNum = nextApps;
-      await RecoilInstaller({ destDir, packageManager });
       await ShadcnInstaller({ destDir, packageManager });
       while (nextNum--) {
         await PrismaInstaller({
@@ -124,7 +123,7 @@ export const InstallPackages = async ({
     if (react?.reactDependencies.reactRouter) {
       await ReactRouterInstaller({ destDir, appName: react.reactName });
     }
-    if (react?.reactDependencies.recoil || next?.nextDependencies.recoil) {
+    if (react?.reactDependencies.recoil) {
       await RecoilInstaller({ destDir, packageManager });
     }
     if (react?.reactDependencies.tailwind) {

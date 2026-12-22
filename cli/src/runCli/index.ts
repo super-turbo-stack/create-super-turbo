@@ -252,7 +252,6 @@ export const runCli = async (): Promise<CliResults> => {
               value: "tanstackQuery",
               label: "tanstack Query (React Query)",
             },
-            { value: "recoil", label: "Recoil" },
             { value: "tailwind", label: "tailwind" },
             { value: "shadcnTailwind", label: "Shadcn-ui(Tailwind included)" },
             { value: "prisma", label: "Prisma" },
@@ -366,7 +365,6 @@ export const runCli = async (): Promise<CliResults> => {
             shadcnTailwind: project.nextDependencies.includes("shadcnTailwind")
               ? true
               : false,
-            recoil: project.nextDependencies.includes("recoil") ? true : false,
             tanstackQuery: project.nextDependencies.includes("tanstackQuery")
               ? true
               : false,

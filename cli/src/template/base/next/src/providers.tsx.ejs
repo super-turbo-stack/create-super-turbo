@@ -2,9 +2,6 @@
 <% if(props.next.nextDependencies.tanstackQuery) { %> 
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 <% } %> 
-<% if(props.next.nextDependencies.recoil) { %>
-import { RecoilRoot } from 'recoil';
-<% } %> 
 <% if(props.next.nextDependencies.nextAuth) { %> 
 import { SessionProvider } from 'next-auth/react';
 <% } %> 
@@ -20,13 +17,7 @@ const Providers = ({ children }: { children: React.ReactNode }) => {
     <% if(props.next.nextDependencies.tanstackQuery) { %>
       <QueryClientProvider client={queryClient}>
     <% } %> 
-    <% if(props.next.nextDependencies.recoil) { %>
-      <RecoilRoot>
-    <% } %> 
       {children}
-    <% if(props.next.nextDependencies.recoil) { %>
-      </RecoilRoot>
-    <% } %> 
     <% if(props.next.nextDependencies.tanstackQuery) { %>
       </QueryClientProvider>
     <% } %> 
