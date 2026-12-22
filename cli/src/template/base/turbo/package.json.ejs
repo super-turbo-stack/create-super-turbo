@@ -13,10 +13,18 @@
     "typescript": "^5.4.5"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.19.0"
   },
   <% if(props.packageManager === 'pnpm') { %>
-    "packageManager": "pnpm@8.15.6"
+    "pnpm": {
+      "overrides": {
+        "ajv@6.12.6": "^6.14.0",
+        "minimatch@9": "^11.0.8",
+        "next>postcss": "^8.5.35",
+        "tsup>esbuild": "^0.28.1"
+      }
+    },
+    "packageManager": "pnpm@10.28.1"
     <% } %>
   <%if(props.packageManager === 'yarn') { %>
     "packageManager": "yarn@1.22.22",

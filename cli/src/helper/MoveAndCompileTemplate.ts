@@ -46,7 +46,7 @@ export const compileTemplates = async (
         file === ".gitignore.ejs" ||
         file === "pnpm-workspace.yaml.ejs"
       ) {
-        fs.renameSync(filePath, filePath.replace(".ejs", ""));
+        fs.renameSync(filePath, filePath.slice(0, -".ejs".length));
       } else if (file.endsWith(".ejs")) {
         const compiledContent = await ejs.renderFile(
           filePath,
@@ -54,7 +54,7 @@ export const compileTemplates = async (
         );
         if (file === "next.config.mjs.ejs" || file === ".env.ejs") {
           await fs.writeFile(filePath, compiledContent as string);
-          fs.renameSync(filePath, filePath.replace(".ejs", ""));
+          fs.renameSync(filePath, filePath.slice(0, -".ejs".length));
           continue;
         }
 
@@ -63,7 +63,7 @@ export const compileTemplates = async (
           file
         );
         await fs.writeFile(filePath, formattedContent as string);
-        fs.renameSync(filePath, filePath.replace(".ejs", ""));
+        fs.renameSync(filePath, filePath.slice(0, -".ejs".length));
       }
     }
   } catch (error) {

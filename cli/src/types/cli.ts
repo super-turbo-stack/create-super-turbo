@@ -24,7 +24,6 @@ export const defaultNext = {
   nextName: "next-app",
   nextDependencies: {
     tanstackQuery: true,
-    recoil: true,
     tailwind: true,
     shadcnTailwind: true,
     nextAuth: true,
@@ -75,7 +74,6 @@ export const defaultOptions: CliResults = {
     nextName: "next-app",
     nextDependencies: {
       tanstackQuery: true,
-      recoil: true,
       tailwind: true,
       shadcnTailwind: true,
       nextAuth: true,

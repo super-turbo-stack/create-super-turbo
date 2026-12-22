@@ -2,13 +2,7 @@
 import Link from 'next/link';
 import Image from "next/image";
 
-<% if( props.next.nextDependencies.recoil) { %>
-import {useRecoilState} from 'recoil';
-import {countState} from '@repo/store';
-import React, { useEffect } from "react";
-<% } else { %> 
     import React, { useState, useEffect } from 'react'
-<% } %> 
 
 <% if(props.next.nextDependencies.tanstackQuery) { %> 
 import {useQuery} from "@tanstack/react-query";
@@ -185,11 +179,7 @@ oading...</Button>
 <% } %> 
 
 function RandomNumberGenerator() {
-    <% if(props.next.nextDependencies.recoil) { %>
-    const [count, setCount] = useRecoilState(countState);
-    <% } else { %> 
       const [count, setCount] = useState(0)
-    <% } %> 
     const generateRandomNumber = () => {
         setCount(Math.floor(Math.random() * 1000));
     };
