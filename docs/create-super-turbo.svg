@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Create Super Turbo</title>
+  <desc id="desc">A terminal prompt branches into React, Next.js and Express apps in one Turborepo.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4">
+      <stop stop-color="#100f25"/>
+      <stop offset="1" stop-color="#201839"/>
+    </linearGradient>
+    <linearGradient id="flare" x2=".8" y2=".9">
+      <stop stop-color="#ffcb78"/>
+      <stop offset=".5" stop-color="#ff7b73"/>
+      <stop offset="1" stop-color="#ef57ac"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#bc6efe" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#814bee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#ae8ede" opacity=".26"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="272" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Inter, Arial, Helvetica, sans-serif">
+    <rect width="1200" height="272" fill="url(#night)"/>
+    <ellipse cx="952" cy="136" rx="310" ry="245" fill="url(#aura)"/>
+    <rect x="780" width="420" height="272" fill="url(#dots)"/>
+
+    <!-- Double chevron and terminal cursor -->
+    <g transform="translate(68 82)" fill="url(#flare)">
+      <path d="M0 0h33l36 54-36 54H0l36-54Z"/>
+      <path d="M49 0h33l36 54-36 54H49l36-54Z"/>
+      <rect x="105" y="93" width="43" height="15" rx="3" fill="#ffe0be"/>
+    </g>
+    <text x="250" y="143" fill="#fff7fc" font-weight="700" font-size="60" letter-spacing="-2.3">Create Super Turbo</text>
+    <text x="254" y="189" fill="#d9cdef" font-size="25">TypeScript apps in one Turborepo</text>
+
+    <!-- One workspace, three app templates -->
+    <g fill="none" stroke-width="3">
+      <path d="M851 136C930 136 909 60 973 60" stroke="#69dcf5"/>
+      <path d="M851 136H973" stroke="#c9adff"/>
+      <path d="M851 136C930 136 909 212 973 212" stroke="#ff9c81"/>
+    </g>
+    <circle cx="851" cy="136" r="31" fill="#302346" stroke="#a184cf" stroke-width="2"/>
+    <path d="m836 127 10 9-10 9m15 0h13" stroke="#fff3ed" stroke-width="4"
+          stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g fill="#191730" stroke-width="1.5">
+      <rect x="973" y="34" width="164" height="52" rx="13" stroke="#69dcf5"/>
+      <rect x="973" y="110" width="164" height="52" rx="13" stroke="#c9adff"/>
+      <rect x="973" y="186" width="164" height="52" rx="13" stroke="#ff9c81"/>
+    </g>
+    <g font-size="22" font-weight="600">
+      <circle cx="998" cy="60" r="5" fill="#69dcf5"/>
+      <circle cx="998" cy="136" r="5" fill="#c9adff"/>
+      <circle cx="998" cy="212" r="5" fill="#ff9c81"/>
+      <text x="1019" y="68" fill="#acf1ff">React</text>
+      <text x="1019" y="144" fill="#e5d6ff">Next.js</text>
+      <text x="1019" y="220" fill="#ffc1a9">Express</text>
+    </g>
+  </g>
+</svg>
